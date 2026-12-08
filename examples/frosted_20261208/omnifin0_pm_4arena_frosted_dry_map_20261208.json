@@ -1,0 +1,241 @@
+{
+  "schema_id": "specsail.power_meter_plan",
+  "schema_version": 1,
+  "plan_id": "omnifin0_pm_4arena_frosted_dry_map_20261208",
+  "rig_id": "omnifin0",
+  "canvas_name": "frosted",
+  "arena_ids": [
+    "arena_1",
+    "arena_2",
+    "arena_3",
+    "arena_4"
+  ],
+  "positions": [
+    {
+      "position_id": "p1_arena_1_frosted_dry_center",
+      "arena_id": "arena_1"
+    },
+    {
+      "position_id": "p2_arena_2_frosted_dry_center",
+      "arena_id": "arena_2"
+    },
+    {
+      "position_id": "p3_arena_3_frosted_dry_center",
+      "arena_id": "arena_3"
+    },
+    {
+      "position_id": "p4_arena_4_frosted_dry_center",
+      "arena_id": "arena_4"
+    },
+    {
+      "position_id": "p5_arena_4_frosted_dry_center_replace",
+      "arena_id": "arena_4"
+    },
+    {
+      "position_id": "p6_arena_3_frosted_dry_center_replace",
+      "arena_id": "arena_3"
+    },
+    {
+      "position_id": "p7_arena_2_frosted_dry_center_replace",
+      "arena_id": "arena_2"
+    },
+    {
+      "position_id": "p8_arena_1_frosted_dry_center_replace",
+      "arena_id": "arena_1"
+    }
+  ],
+  "drift_fill": {
+    "fill_id": "white_drift",
+    "rgba8": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "wavelength_nm": 550,
+    "note": "single-wavelength placeholder; correct with SpecSail spectra"
+  },
+  "fills": [
+    {
+      "fill_id": "ref00_white_255",
+      "rgba8": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic drift reference"
+    },
+    {
+      "fill_id": "ref00_black",
+      "rgba8": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic offset reference"
+    },
+    {
+      "fill_id": "white_060",
+      "rgba8": [
+        60,
+        60,
+        60,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "white_128",
+      "rgba8": [
+        128,
+        128,
+        128,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "green_255",
+      "rgba8": [
+        0,
+        255,
+        0,
+        255
+      ],
+      "wavelength_nm": 530,
+      "note": "green: broad hump; 530 kept for continuity"
+    },
+    {
+      "fill_id": "red_255",
+      "rgba8": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "wavelength_nm": 629,
+      "note": "red primary"
+    },
+    {
+      "fill_id": "black",
+      "rgba8": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "offset: sensor dark + projector black + room light"
+    },
+    {
+      "fill_id": "white_020",
+      "rgba8": [
+        20,
+        20,
+        20,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "white_030",
+      "rgba8": [
+        30,
+        30,
+        30,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "white_255",
+      "rgba8": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "white_118",
+      "rgba8": [
+        118,
+        118,
+        118,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "blue_255",
+      "rgba8": [
+        0,
+        0,
+        255,
+        255
+      ],
+      "wavelength_nm": 456,
+      "note": "blue primary"
+    },
+    {
+      "fill_id": "ref01_white_255",
+      "rgba8": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic drift reference"
+    },
+    {
+      "fill_id": "ref01_black",
+      "rgba8": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic offset reference"
+    }
+  ],
+  "readings_per_fill": 10,
+  "average_count": 100,
+  "settle_s": 1.5,
+  "sensor": {
+    "model": "S130VC",
+    "serial_expected": "260706125",
+    "aperture_diameter_mm": 9.5,
+    "aperture_provenance": "S130C family spec; S130VC unconfirmed",
+    "nd_filter": "open"
+  },
+  "meter": {
+    "model": "PM100USB",
+    "serial_expected": "M01326168",
+    "range_upper_W": 0.00178,
+    "lowpass": true,
+    "note": "1.78 mW fixed range, the same as the 10-24 B50 reference sweep T220444Z (read back 1.783426E-03). The 17.8 mW request in the 20261111 plan is not accepted on this S130VC/PM100USB: on 2026-11-19 it fell to 1.538 \u00b5W and white overranged."
+  },
+  "notes": [
+    "Frosted canvas dry map: rig.yml rev 19 (deeb98c9) configuration frosted_dish_on_solid_shelf; palm2_frosted copies c1-c4 in arenas 1-4 (copy n in arena n), sandblasted underside as the screen, dry, on the solid shelf, re-centred on the outline circles after step 8. Citrus 2541084 (3f15dea7), canvas frosted 423c758b, scale accepted (4.2152/4.2177/4.2202/4.2276 px/mm), DP-2 240 Hz.",
+    "Projector Brightness 50, Contrast 30, Picture Mode User, source HDMI; nothing on the projector is changed.",
+    "Sensor: S130VC, ND slider at its open stop, face clean, flat on the dish top at the dish centre crosshair, no Parafilm; same support at every position. Describe the placement in each placement note.",
+    "All four arenas show the same fill (canvas_fill full_canvas), outside canvas black. Neighbour scatter is therefore included; a one-arena-lit stray-light check waits for Citrus #65.",
+    "Codes: Orange's pilot set 0/20/30/60/118/255 plus 128 (comparison with shadow/gel curves) and R/G/B 255. Order shuffled with seed 20261208; white/black references at start and end of each position.",
+    "Positions p1-p4 arenas 1-4, then p5-p8 lift-and-replace in reverse order (4-1) for placement repeatability.",
+    "Room lights off, box closed, IR arrays (PDU 7, 8) off, NIR filters off. No Orange capture during the run.",
+    "Expect strong arena differences (Orange dry camera maps: arena 4 about 0.23x arena 2; arena 2 hot spots). Low codes in arena 4 may sit near the meter floor at the fixed 1.78 mW range."
+  ]
+}

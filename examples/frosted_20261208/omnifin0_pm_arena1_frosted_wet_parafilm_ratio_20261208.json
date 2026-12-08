@@ -1,0 +1,148 @@
+{
+  "schema_id": "specsail.power_meter_plan",
+  "schema_version": 1,
+  "plan_id": "omnifin0_pm_arena1_frosted_wet_parafilm_ratio_20261208",
+  "rig_id": "omnifin0",
+  "canvas_name": "frosted",
+  "arena_ids": [
+    "arena_1",
+    "arena_2",
+    "arena_3",
+    "arena_4"
+  ],
+  "positions": [
+    {
+      "position_id": "b1_BARE_arena1_frosted_wet_center",
+      "arena_id": "arena_1"
+    },
+    {
+      "position_id": "f1_PARAFILM_arena1_frosted_wet_center",
+      "arena_id": "arena_1"
+    },
+    {
+      "position_id": "b2_BARE_arena1_frosted_wet_center",
+      "arena_id": "arena_1"
+    },
+    {
+      "position_id": "f2_PARAFILM_arena1_frosted_wet_center",
+      "arena_id": "arena_1"
+    },
+    {
+      "position_id": "b3_BARE_arena1_frosted_wet_center",
+      "arena_id": "arena_1"
+    }
+  ],
+  "drift_fill": {
+    "fill_id": "white_drift",
+    "rgba8": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "wavelength_nm": 550,
+    "note": "single-wavelength placeholder; correct with SpecSail spectra"
+  },
+  "fills": [
+    {
+      "fill_id": "ref00_white_255",
+      "rgba8": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic drift reference"
+    },
+    {
+      "fill_id": "ref00_black",
+      "rgba8": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic offset reference"
+    },
+    {
+      "fill_id": "white_128",
+      "rgba8": [
+        128,
+        128,
+        128,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "black",
+      "rgba8": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "offset: sensor dark + projector black + room light"
+    },
+    {
+      "fill_id": "white_255",
+      "rgba8": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "single-wavelength placeholder; correct with SpecSail spectra"
+    },
+    {
+      "fill_id": "ref01_white_255",
+      "rgba8": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic drift reference"
+    },
+    {
+      "fill_id": "ref01_black",
+      "rgba8": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "wavelength_nm": 550,
+      "note": "periodic offset reference"
+    }
+  ],
+  "readings_per_fill": 10,
+  "average_count": 100,
+  "settle_s": 1.5,
+  "sensor": {
+    "model": "S130VC",
+    "serial_expected": "260706125",
+    "aperture_diameter_mm": 9.5,
+    "aperture_provenance": "S130C family spec; S130VC unconfirmed",
+    "nd_filter": "open"
+  },
+  "meter": {
+    "model": "PM100USB",
+    "serial_expected": "M01326168",
+    "range_upper_W": 0.00178,
+    "lowpass": true,
+    "note": "1.78 mW fixed range, the same as the 10-24 B50 reference sweep T220444Z (read back 1.783426E-03). The 17.8 mW request in the 20261111 plan is not accepted on this S130VC/PM100USB: on 2026-11-19 it fell to 1.538 \u00b5W and white overranged."
+  },
+  "notes": [
+    "Frosted canvas dry map: rig.yml rev 19 (deeb98c9) configuration frosted_dish_on_solid_shelf; palm2_frosted copies c1-c4 in arenas 1-4 (copy n in arena n), sandblasted underside as the screen, WET (water in each dish, as Jeremy fills them for fish), on the solid shelf, re-centred on the outline circles after step 8. Citrus 2541084 (3f15dea7), canvas frosted 423c758b, scale accepted (4.2152/4.2177/4.2202/4.2276 px/mm), DP-2 240 Hz.",
+    "Projector Brightness 50, Contrast 30, Picture Mode User, source HDMI; nothing on the projector is changed.",
+    "Parafilm transmission on the frosted wet dish, arena 1 centre (dish c1, wet as in run T181645Z). Alternate BARE (no Parafilm, sensor face clean and dry, air gap above the water) and PARAFILM (same Parafilm as the wet map), same holder and height every time. Ratio PARAFILM/BARE replaces the gel 0.822 from 2026-10-27 for the frosted wet-vs-dry comparison.",
+    "All four arenas show the same fill (canvas_fill), outside canvas black. Room lights off, box closed, IR off. No Orange capture."
+  ]
+}
